@@ -1,0 +1,28 @@
+{
+  "id": "org.kekikakademi.stremio.demo",
+  "version": "1.0.0",
+  "name": "KekikAkademi (Demo)",
+  "description": "Shembull addon publik/zyrtar (YouTube/TRT) p\u00ebr Stremio.",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/5/50/Flag_of_Turkey.svg",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "kekikakademi_movies",
+      "name": "KekikAkademi \u2013 Filma (Demo)"
+    },
+    {
+      "type": "series",
+      "id": "kekikakademi_series",
+      "name": "KekikAkademi \u2013 Dizi (Demo)"
+    }
+  ]
+}

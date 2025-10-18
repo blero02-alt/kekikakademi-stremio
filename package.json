@@ -1,0 +1,14 @@
+{
+  "name": "kekikakademi-stremio",
+  "version": "1.0.0",
+  "description": "Sample Turkish catalog (public/official) as a Stremio addon. Deploy to Vercel.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "stremio-addon-sdk": "^1.6.7"
+  }
+}
